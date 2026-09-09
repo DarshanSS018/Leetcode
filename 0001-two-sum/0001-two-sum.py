@@ -5,13 +5,18 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
-        # t=target
-        # l = []
-        for i in range(len(nums)):
-            for j in range(i):
-                if nums[i] + nums[j] == target:
-                    return [j, i]
+    
+        # for i in range(len(nums)):
+        #     for j in range(i):
+        #         if nums[i] + nums[j] == target:
+        #             return [j, i]
                 
+        seen = {}
+        for i in range(len(nums)):
+            need = target - nums[i]
+            if need in seen:
+                return [seen[need],i]
+            seen[nums[i]]=i
                     
             
 
