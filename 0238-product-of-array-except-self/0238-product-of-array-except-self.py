@@ -13,10 +13,10 @@ class Solution(object):
         #         p *= nums[j]
         #     new.append(p)        
         # return new
-        ans = []
+        ans = [1]*len(nums)
         p = 1
         for i in range(len(nums)):
-            ans.append(p)
+            ans[i]=p
             p *= nums[i]
 
         p = 1
