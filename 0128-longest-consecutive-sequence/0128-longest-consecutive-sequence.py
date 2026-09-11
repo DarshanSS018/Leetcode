@@ -13,10 +13,9 @@ class Solution(object):
             if new[i+1] == new[i] + 1:
                 count +=1
                 max_c = max(count,max_c)
-            elif new[i+1] == new[i]:
-                count+=0
-            else:
+            elif new[i+1] != new[i]:
                 count = 1
+    
         return max_c
 
         
