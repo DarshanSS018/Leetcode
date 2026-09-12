@@ -4,10 +4,16 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        l = []
-        sum = 0
-        for n in nums:
-            sum += n
-            l.append(sum)
-        return l
+        # l = []
+        # summ = 0
+        # for n in nums:
+        #     summ += n
+        #     l.append(summ)
+        # return l
+
+        summ = 0
+        for i in range(len(nums)):
+            summ+= nums[i]
+            nums[i] = summ
+        return nums
         
