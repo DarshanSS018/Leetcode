@@ -19,8 +19,8 @@ class NumArray(object):
         """
         if left == 0:
             return self.prefix[right]
-        else:
-            return self.prefix[right] - self.prefix[left-1]
+        
+        return self.prefix[right] - self.prefix[left-1]
 
         
 
