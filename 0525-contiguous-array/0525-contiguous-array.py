@@ -17,6 +17,8 @@ class Solution(object):
         #             max_l = max(max_l,j-i+1)
         # return max_l
 
+
+# find prefix sum then analyse for algo then ull understand this logic keep 0 as -1 and 1 as +1 for prefix sum
         total = 0
         max_l = 0
         s = {}
