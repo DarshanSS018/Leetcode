@@ -127,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/DarshanSS018/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/DarshanSS018/Leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
