@@ -13,6 +13,7 @@ class Solution(object):
         #         p *= nums[j]
         #     new.append(p)        
         # return new
+        
         ans = [1]*len(nums)
         p = 1
         for i in range(len(nums)):
