@@ -15,7 +15,6 @@ class Solution(object):
         #         max_c = max(count,max_c)
         #     elif new[i+1] != new[i]:
         #         count = 1
-    
         # return max_c
 
         max_c = 0
