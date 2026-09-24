@@ -15,6 +15,7 @@ class Solution(object):
         #     if s[n] > (len(nums)//2):
         #         return n
 
+
         val = 0
         c = 0
         for n in nums:
