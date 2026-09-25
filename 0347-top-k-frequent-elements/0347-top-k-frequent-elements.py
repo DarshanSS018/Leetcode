@@ -16,8 +16,6 @@ class Solution(object):
         for i in range(k):
             l.append(a[i][0])
         return l
-
-
         # buk = [[]for _ in range(len(nums)+1)]
         # for n in s:
         #     buk[s[n]].append(n)
