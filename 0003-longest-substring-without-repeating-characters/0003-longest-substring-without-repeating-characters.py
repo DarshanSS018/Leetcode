@@ -8,16 +8,12 @@ class Solution(object):
         l = 0
         r = 0
         leng =0
-        for i in range(len(s)):
+        for r in range(len(s)):
             while s[r] in seen:
                 seen.remove(s[l])
                 l += 1
-            
-            else:
-                seen.add(s[r])
-            
+            seen.add(s[r])
             leng = max(leng,r-l+1)
-            r+=1
         return leng
             
 
