@@ -13,6 +13,7 @@ class NumArray(object):
 
     def sumRange(self, left, right):
         """
+
         :type left: int
         :type right: int
         :rtype: int
@@ -22,7 +23,7 @@ class NumArray(object):
         
         return self.prefix[right] - self.prefix[left-1]
 
-        
+
 
 
 # Your NumArray object will be instantiated and called as such:
