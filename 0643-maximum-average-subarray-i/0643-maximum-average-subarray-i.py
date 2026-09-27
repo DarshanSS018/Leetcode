@@ -20,7 +20,7 @@ class Solution(object):
             total -= nums[i-k]
             total += nums[i]
             max_a = max(max_a,(total / float(k)))
-        return max_a
+        return max_a 
             
         
         
