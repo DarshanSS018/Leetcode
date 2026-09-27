@@ -5,6 +5,23 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
+
+        # max_l = 0
+        # for i in range(len(s)):
+        #     count = {}
+        #     for j in range(i,len(s)):
+        #         count[s[j]] = count.get(s[j],0) + 1
+        #         max_f = max(count.values())
+        #         replace = (j-i+1) - max_f
+        #         if replace <= k:
+        #             max_l = max(max_l,j-i+1)
+        # return max_l
+                
+
+
+
+
+
         l=0
         r=0
         leng=0
