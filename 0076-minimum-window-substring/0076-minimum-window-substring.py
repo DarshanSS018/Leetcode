@@ -5,7 +5,8 @@ class Solution(object):
         :type t: str
         :rtype: str
         """
-
+        # if len(t)>len(s):
+        #     return "" 
         # min_l = float('inf')
         # ans =""
         # for i in range(len(s)):
