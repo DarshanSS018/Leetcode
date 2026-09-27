@@ -29,6 +29,8 @@ class Solution(object):
         # return ans
                 
 
+
+# also sexy logic
         if len(t)>len(s):
             return ""   
         need = {}
