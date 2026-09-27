@@ -17,6 +17,7 @@ class Solution(object):
         #     return 0
         # return min_l
 
+# this logic is beautiful
         left = 0
         right = 0
         total = 0
@@ -27,7 +28,6 @@ class Solution(object):
                 min_l = min(min_l,right-left+1)
                 total -= nums[left]
                 left += 1
-
         if min_l == float('inf'):
             return 0
         return min_l
