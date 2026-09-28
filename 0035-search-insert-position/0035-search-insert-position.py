@@ -17,15 +17,15 @@ class Solution(object):
 
         l = 0
         r = len(nums)-1
-        flag = 0
+        # flag = 0
         while l <= r:
             mid = (l+r)//2
             if nums[mid] == target:
-                flag = 0
+                # flag = 1
                 return mid
             elif nums[mid]>target:
                 r = mid -1
             elif nums[mid]<target:
                 l= mid+1
-        if not flag:
-            return l
+        # if not flag:
+        return l
