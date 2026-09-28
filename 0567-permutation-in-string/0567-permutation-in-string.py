@@ -13,6 +13,8 @@ class Solution(object):
         #         return True
         # return False
   
+
+#   under this 2 optimised codes with same logic but one with smaller syntax
         # k = len(s1)
         # c1 = {}
         # c2 = {}
@@ -41,6 +43,7 @@ class Solution(object):
         #     if c1 == c2:
         #         return True
         # return False
+
 
         k = len(s1)
         c1 ={}
