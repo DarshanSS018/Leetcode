@@ -7,8 +7,6 @@ class Solution(object):
         # profit = 0
         # for i in range(len(prices)):
         #     for j in range(i+1,len(prices)):
-        #         if not j  > i:
-        #             continue
         #         p = prices[j]-prices[i]
         #         profit = max(profit,p)
         # return profit
