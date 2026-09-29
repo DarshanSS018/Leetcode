@@ -11,25 +11,24 @@ class Solution(object):
         :rtype: bool
         """
 
-        cur = head
-        seen = set()
-        while cur:
-            if cur in seen:
-                return True
-            seen.add(cur)
-            cur = cur.next
-        return False
-
-
-
-        # slow = head
-        # fast = head
-        # while head:
-        #     slow = slow.next
-        #     fast = fast.next.next
-        #     if slow == fast:
+        # cur = head
+        # seen = set()
+        # while cur:
+        #     if cur in seen:
         #         return True
-        #     head = head.next
+        #     seen.add(cur)
+        #     cur = cur.next
         # return False
+
+
+
+        slow = head
+        fast = head
+        while fast and fast.next:
+            slow = slow.next
+            fast = fast.next.next
+            if slow == fast:
+                return True
+        return False
 
         
