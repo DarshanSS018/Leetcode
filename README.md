@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/DarshanSS018/Leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/DarshanSS018/Leetcode/tree/master/0049-group-anagrams) |
+| [0148-sort-list](https://github.com/DarshanSS018/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/DarshanSS018/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/DarshanSS018/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/DarshanSS018/Leetcode/tree/master/0242-valid-anagram) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/DarshanSS018/Leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/DarshanSS018/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/DarshanSS018/Leetcode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/DarshanSS018/Leetcode/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DarshanSS018/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0567-permutation-in-string](https://github.com/DarshanSS018/Leetcode/tree/master/0567-permutation-in-string) |
 ## String
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/DarshanSS018/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/DarshanSS018/Leetcode/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/DarshanSS018/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/DarshanSS018/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/DarshanSS018/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/DarshanSS018/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/DarshanSS018/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/DarshanSS018/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/DarshanSS018/Leetcode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/DarshanSS018/Leetcode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/DarshanSS018/Leetcode/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -210,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/DarshanSS018/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/DarshanSS018/Leetcode/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
