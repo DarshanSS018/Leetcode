@@ -41,7 +41,7 @@ class Solution(object):
 
         return self.merge(left,right)
     
-    def merge(slef,left,right):
+    def merge(self,left,right):
         dum = ListNode(0)
         cur = dum
         while left and right:
