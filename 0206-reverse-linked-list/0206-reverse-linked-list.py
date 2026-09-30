@@ -9,25 +9,27 @@ class Solution(object):
         :type head: Optional[ListNode]
         :rtype: Optional[ListNode]
         """
-        # previous =  None
-        # current = head
-        # while current:
-        #     next_n = current.next
-        #     current.next = previous
-        #     previous = current
-        #     current = next_n
-        # return previous
+        # l = []
+        # cur = head
+        # while cur:
+        #     l.append(cur.val)
+        #     cur = cur.next
+        # l.reverse()
+        # cur = head
+        # for n in l:
+        #     cur.val = n
+        #     cur = cur.next
+        # return head
 
-        l = []
-        cur = head
-        while cur:
-            l.append(cur.val)
-            cur = cur.next
-        l.reverse()
-        cur = head
-        for n in l:
-            cur.val = n
-            cur = cur.next
-        return head
+        previous =  None
+        current = head
+        while current:
+            next_n = current.next
+            current.next = previous
+            previous = current
+            current = next_n
+        return previous
+
+        
 
         
