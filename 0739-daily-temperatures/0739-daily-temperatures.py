@@ -21,6 +21,9 @@ class Solution(object):
         #             break
         # return l
 
+
+
+# playing using idices push and pop in thee stack
         n = len(temperatures)
         ans = [0]*n
         stack = []
