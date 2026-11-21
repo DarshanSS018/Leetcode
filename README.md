@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/DarshanSS018/Leetcode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/DarshanSS018/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/DarshanSS018/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/DarshanSS018/Leetcode/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/DarshanSS018/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DarshanSS018/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/DarshanSS018/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/DarshanSS018/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/DarshanSS018/Leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/DarshanSS018/Leetcode/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/DarshanSS018/Leetcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/DarshanSS018/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/DarshanSS018/Leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/DarshanSS018/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/DarshanSS018/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/DarshanSS018/Leetcode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/DarshanSS018/Leetcode/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/DarshanSS018/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0994-rotting-oranges](https://github.com/DarshanSS018/Leetcode/tree/master/0994-rotting-oranges) |
@@ -264,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/DarshanSS018/Leetcode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/DarshanSS018/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/DarshanSS018/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0133-clone-graph](https://github.com/DarshanSS018/Leetcode/tree/master/0133-clone-graph) |
@@ -332,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/DarshanSS018/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/DarshanSS018/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/DarshanSS018/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/DarshanSS018/Leetcode/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |
