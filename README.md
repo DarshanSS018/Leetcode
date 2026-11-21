@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/DarshanSS018/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/DarshanSS018/Leetcode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/DarshanSS018/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/DarshanSS018/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/DarshanSS018/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DarshanSS018/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/DarshanSS018/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -323,4 +324,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/DarshanSS018/Leetcode/tree/master/0207-course-schedule) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/DarshanSS018/Leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/DarshanSS018/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
