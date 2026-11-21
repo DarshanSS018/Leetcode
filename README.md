@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/DarshanSS018/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/DarshanSS018/Leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/DarshanSS018/Leetcode/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DarshanSS018/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0435-non-overlapping-intervals](https://github.com/DarshanSS018/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/DarshanSS018/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/DarshanSS018/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/DarshanSS018/Leetcode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/DarshanSS018/Leetcode/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/DarshanSS018/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Queue
 |  |
@@ -350,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/DarshanSS018/Leetcode/tree/master/0056-merge-intervals) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/DarshanSS018/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
